@@ -1,0 +1,38 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  width: 100%;
+  margin: 0;
+  overflow-x: clip;
+  background-color: #ffffff;
+}
+
+#root {
+  width: 100%;
+  overflow-x: clip;
+  background-color: #ffffff;
+}
+
+img,
+video,
+svg {
+  max-width: 100%;
+}
+
+img[class*='object-cover'] {
+  height: 100%;
+  max-width: 100%;
+}
