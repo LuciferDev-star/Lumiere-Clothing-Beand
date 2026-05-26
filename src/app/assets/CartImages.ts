@@ -1,22 +1,11 @@
-/** Women's collection images — URL imports avoid TS path issues with spaces in filenames */
+/** Cart recommendation images — paths must match filename case (Linux deploy is case-sensitive) */
 
-export const recommendProduct1 = new URL(
-    "../../imports/LumiereColloection2/Female model 1.jpg",
-    import.meta.url
-  ).href;
-  
-  export const recommendProduct2 = new URL(
-    "../../imports/LumiereColloection2/Female model 2.jpg",
-    import.meta.url
-  ).href;
-  
-  export const recommendProduct3 = new URL(
-    "../../imports/LumiereColloection2/Female model 3.jpg",
-    import.meta.url
-  ).href;
-  
-  export const recommendProduct4 = new URL(
-    "../../imports/LumiereColloection2/Female model 4.jpg",
-    import.meta.url
-  ).href;
-  
+import recommendProduct1Img from "../../imports/LumiereColloection2/Female Model 1.jpg";
+import recommendProduct2Img from "../../imports/LumiereColloection2/Female Model 2.jpg";
+import recommendProduct3Img from "../../imports/LumiereColloection2/Female Model 3.jpg";
+import recommendProduct4Img from "../../imports/LumiereColloection2/Female Model 4.jpg";
+
+export const recommendProduct1 = recommendProduct1Img;
+export const recommendProduct2 = recommendProduct2Img;
+export const recommendProduct3 = recommendProduct3Img;
+export const recommendProduct4 = recommendProduct4Img;
